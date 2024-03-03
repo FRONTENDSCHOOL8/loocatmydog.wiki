@@ -1,4 +1,4 @@
-# Home
+# <a href="https://github.com/FRONTENDSCHOOL8/loocatmydog/wiki">Home</a>
 
 ## 💡 Introduction
 <ul>
@@ -36,7 +36,6 @@
 <details>
  <summary>✒ Conventions</summary>
  <ul>
-<a href=""></a>
   <li><a href="https://github.com/FRONTENDSCHOOL8/loocatmydog/wiki/JavaScript-Coding-Convention">JavaScript</a></li>
   <li><a href="https://github.com/FRONTENDSCHOOL8/loocatmydog/wiki/React-Coding-Convention">React.js</a></li>
   <li><a href="https://github.com/FRONTENDSCHOOL8/loocatmydog/wiki/Styled%E2%80%90components-Convention">Styled-components</a></li>
